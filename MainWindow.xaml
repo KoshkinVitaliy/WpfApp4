@@ -1,0 +1,75 @@
+﻿<Window x:Class="WpfApp4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp4"
+        mc:Ignorable="d"
+        Title="MainWindow" 
+        MinHeight="800" 
+        MinWidth="450"
+        Height="800" 
+        Width="450"
+        WindowStartupLocation="CenterScreen"
+        Background="#2E4057">
+    <Grid>
+        <StackPanel VerticalAlignment="Center"
+                    HorizontalAlignment="Center">
+            <TextBlock Text="Валидация"
+                       Foreground="#F18F01"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"/>
+            <Label x:Name="SurnameLabel"
+                   Content="Фамлилия"
+                   Foreground="#F18F01"
+                   FontSize="14"/>
+            <TextBox x:Name="SurnameTextBox"
+                     Width="200"
+                     Height="30"
+                     VerticalContentAlignment="Center"/>
+            <Label Content="Имя"
+                   Foreground="#F18F01"
+                   FontSize="14"/>
+            <TextBox x:Name="NameTextBox"
+          Width="200"
+          Height="30"
+          VerticalContentAlignment="Center"/>
+            <Label Content="Отчество"
+        Foreground="#F18F01"
+        FontSize="14"/>
+            <TextBox x:Name="PatronymTextBox"
+          Width="200"
+          Height="30"
+          VerticalContentAlignment="Center"/>
+            <Label Content="E-mail"
+        Foreground="#F18F01"
+        FontSize="14"/>
+            <TextBox x:Name="EmailTextBox"
+          Width="200"
+          Height="30"
+          VerticalContentAlignment="Center"/>
+            <Label Content="ИНН"
+        Foreground="#F18F01"
+        FontSize="14"/>
+            <TextBox x:Name="InnTextBox"
+          Width="200"
+          Height="30"
+          VerticalContentAlignment="Center"/>
+            <Button Content="Получить данные"
+                    Margin="0 30 0 0"
+                    Height="40"
+                    Background="#99C24D"
+                    Foreground="White"
+                    FontSize="16"
+                    Cursor="Hand" Click="GetData"/>
+            <Button Content="Проверить"
+                    Margin="0 30 0 0"
+                    Height="40"
+                    Background="#048BA8"
+                    Foreground="White"
+                    FontSize="16"
+                    Cursor="Hand" Click="CheckData"/>
+        </StackPanel>
+    </Grid>
+</Window>
